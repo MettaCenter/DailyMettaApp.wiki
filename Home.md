@@ -34,7 +34,7 @@ Person | Personal todo | Assigned issues | [Timezone](http://www.thetimezoneconv
 [Tord](https://github.com/SunyataZero) | [link](https://github.com/MettaCenter/DailyMettaApp/issues/1) | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/SunyataZero) | GMT+2 | Volunteer coordination, programming
 Stephanie | | | GMT-7 |
 [Christine](https://github.com/SunnyGolden8) | | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/SunnyGolden8) | GMT-7 | Programming
-[Christine](https://github.com/gerhardvanwyk) | | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/gerhardvanwyk) | GMT+2 | Programming
+[Gerhard](https://github.com/gerhardvanwyk) | | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/gerhardvanwyk) | GMT+2 | Programming
 
 
 Remember: Don’t do anything that isn’t play❣
