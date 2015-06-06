@@ -12,6 +12,7 @@ We are now almost done with the req. spec. and am working on the graphical desig
 
 #### Suggested way to proceed
 A rough outline of the road ahead:
+
 1. Playing around with Atom, downloading articles
 2. Creating a core prototype with the core features (but not much else)
 3. Testing, publishing
