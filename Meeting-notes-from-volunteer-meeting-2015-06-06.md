@@ -1,3 +1,7 @@
+Present at the meeting: Sky, Prashanth, Tord
+
+Secretary: Tord
+
 ### Tech architecture
 
 #### Reading from the server
