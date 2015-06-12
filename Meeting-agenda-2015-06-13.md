@@ -37,7 +37,10 @@ We would like to use colors and margins to make clear that the search is not in 
 
 ### Tech architecture
 
-#### Downloading
+#### Choosing feed type
+[ ] Are we going with RSS or Atom?
+
+#### Downloading data
 Sky wrote:
 > WordPress provides feeds for categories already. If we want to limit the date range, I suspect I’d have to make some modifications, but ideally I would suggest that if the app can use the standard feed(s) we will be in good shape already.
 > 
@@ -53,7 +56,7 @@ Sky wrote:
 > Host: mettacenter.org
 > Connection: close
 
-#### Parsing [{link to issue}](https://github.com/MettaCenter/DailyMettaApp/issues/2)
+#### Parsing data [{link to issue}](https://github.com/MettaCenter/DailyMettaApp/issues/2)
 Three alternatives:
 * XmlPullParser
 * SAX
