@@ -30,4 +30,26 @@ We would like to use colors and margins to make clear that the search is not in 
 
 ### Tech architecture
 
+#### Downloading
+Sky wrote:
+> WordPress provides feeds for categories already. If we want to limit the date range, I suspect I’d have to make some modifications, but ideally I would suggest that if the app can use the standard feed(s) we will be in good shape already.
+> 
+> http://mettacenter.org/category/daily-metta/feed/
+> 
+> GET /category/daily-metta/feed/ HTTP/1.1
+> Host: mettacenter.org
+> Connection: close
+> 
+> http://mettacenter.org/category/daily-metta/feed/atom/
+> 
+> GET /category/daily-metta/feed/atom/ HTTP/1.1
+> Host: mettacenter.org
+> Connection: close
+
+#### Parsing
+Three alternatives:
+* XmlPullParser
+* SAX
+* DOM parser
+
 
