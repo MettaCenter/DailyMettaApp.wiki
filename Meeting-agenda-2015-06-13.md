@@ -25,7 +25,14 @@ We would like to use colors and margins to make clear that the search is not in 
 
 #### Advertising
 * [ ] What can we ask the volunteers to commit time-wise?
-* [ ] What are we looking for? Design, test, programming?
+* [ ] What are we looking for?
+  * Design
+    * Text apps
+  * Programming
+    * Parsers, SAX, DOM, XmlPullParser
+  * Test
+    * Auto-test
+  * More? documentation?
 
 
 ### Tech architecture
