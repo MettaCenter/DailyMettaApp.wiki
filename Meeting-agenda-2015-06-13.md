@@ -46,10 +46,8 @@ Sky wrote:
 > Host: mettacenter.org
 > Connection: close
 
-#### Parsing
+#### Parsing [{link to issue}](https://github.com/MettaCenter/DailyMettaApp/issues/2)
 Three alternatives:
 * XmlPullParser
 * SAX
 * DOM parser
-
-
