@@ -40,6 +40,10 @@ We would like to use colors and margins to make clear that the search is not in 
 #### Choosing feed type
 [ ] Are we going with RSS or Atom?
 
+XML files:
+* [daily_metta_rss](https://drive.google.com/file/d/0B_YFLvEhbTAqbUFERGc5V0hvb28/view?usp=sharing)
+* [daily_metta_atom](https://drive.google.com/file/d/0B_YFLvEhbTAqbHU0TGpwd1RlRW8/view?usp=sharing)
+
 #### Downloading data
 Sky wrote:
 > WordPress provides feeds for categories already. If we want to limit the date range, I suspect I’d have to make some modifications, but ideally I would suggest that if the app can use the standard feed(s) we will be in good shape already.
