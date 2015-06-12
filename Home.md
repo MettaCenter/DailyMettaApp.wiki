@@ -8,10 +8,10 @@ Welcome! The table below shows various software activities and their status in o
 
 Activity | Status | Open issues | Templates/Checklists | Docs directory
 --- | --- | --- | --- | ---
-1. [*Requirements*](http://en.wikipedia.org/wiki/Requirements_analysis) | Active | -
-2. [*UX design*](http://en.wikipedia.org/wiki/User_experience_design) | Active | 
-3. [*Tech architecture*](http://en.wikipedia.org/wiki/Software_design) | Active |
-4. [*Construction*](http://en.wikipedia.org/wiki/Software_construction) | 
+1. [*Requirements*](http://en.wikipedia.org/wiki/Requirements_analysis) | [Completed](https://github.com/MettaCenter/DailyMettaApp/blob/master/docs/requirements-specification.md) | -
+2. [*UX design*](http://en.wikipedia.org/wiki/User_experience_design) | Ongoing | 
+3. [*Tech architecture*](http://en.wikipedia.org/wiki/Software_design) | Ongoing |
+4. [*Construction*](http://en.wikipedia.org/wiki/Software_construction) | Starting
 5. [*Testing*](http://en.wikipedia.org/wiki/Software_testing) | 
 6. [*Deployment*](http://en.wikipedia.org/wiki/Software_deployment) | 
 7. [*Maintenance*](http://en.wikipedia.org/wiki/Software_maintenance) | 
