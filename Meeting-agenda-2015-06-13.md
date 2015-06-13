@@ -1,3 +1,5 @@
+https://groups.google.com/forum/#!topic/metta-center-developers/kDEF42IrZfk
+
 
 ### Presentation of where we are in the project
 Taking about 10 minutes to show Michael the current state of the project and maybe going into the design a little while Michael is with us
