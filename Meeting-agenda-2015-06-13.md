@@ -6,7 +6,7 @@ Taking about 10 minutes to show Michael the current state of the project and may
 
 ### UX design
 
-What we have so far: [{click to download}](https://drive.google.com/file/d/0B_YFLvEhbTAqcTFzUHV4ODdnQ1k/view?usp=sharing)
+What we have so far: [{click to view/download}](https://drive.google.com/file/d/0B_YFLvEhbTAqcTFzUHV4ODdnQ1k/view?usp=sharing)
 
 #### Overview: Three screens:
 * 1. article (parent activity and starting activity)
