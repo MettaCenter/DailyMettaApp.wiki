@@ -29,12 +29,17 @@ Activity | Open issues | Templates/Checklists
 
 ##### Overview
 
-Person | Personal todo | Assigned issues | [Timezone](http://www.thetimezoneconverter.com/) | Roles
---- | --- | --- | --- | --- | ---
-[Tord](https://github.com/SunyataZero) | [link](https://github.com/MettaCenter/DailyMettaApp/issues/1) | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/SunyataZero) | GMT+2 | Volunteer coordination, programming
+Person | Personal todo | Assigned issues | [Timezone](http://www.thetimezoneconverter.com/) | Roles | Hours/week
+--- | --- | --- | --- | --- | --- | ---
 Stephanie | | | GMT-7 |
+Michael |
+[Tord](https://github.com/SunyataZero) | [link](https://github.com/MettaCenter/DailyMettaApp/issues/1) | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/SunyataZero) | GMT+2 | Volunteer coordination, programming | 10+
 [Christine](https://github.com/SunnyGolden8) | | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/SunnyGolden8) | GMT-7 | Programming
 [Gerhard](https://github.com/gerhardvanwyk) | | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/gerhardvanwyk) | GMT+2 | Programming
+Sky | 
+Prashanth | 
+Nandu | 
+Anders | 
 
 
 Remember: Don’t do anything that isn’t play❣
