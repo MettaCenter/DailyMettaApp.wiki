@@ -33,14 +33,13 @@ Person | Roles | Hours/week | Assigned issues | [Timezone](http://www.thetimezon
 --- | --- | --- | --- | --- | ---
 Stephanie | | | | GMT-7
 Michael | | | | GMT-7
-[Tord](https://github.com/SunyataZero) | [link](https://github.com/MettaCenter/DailyMettaApp/issues/1) | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/SunyataZero) | Sweden | Volunteer coordination, programming | 10+
-[Christine](https://github.com/SunnyGolden8) | Programming | | GMT-7 | 
-[Gerhard](https://github.com/gerhardvanwyk) | Programming | | GMT+2 | 
+[Tord](https://github.com/SunyataZero) | Volunteer coordination, programming | 10+ | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/SunyataZero) | Sweden
+[Christine](https://github.com/SunnyGolden8) | Programming | | | 
+[Gerhard](https://github.com/gerhardvanwyk) | Programming | | | 
 [Sky](https://github.com/jimsky7) | | | | 
 [Prashanth](https://github.com/prashant-nema) | | | | 
 Anders | | | | 
 Nandu | | | | 
-
 
 
 Remember: Don’t do anything that isn’t play❣
