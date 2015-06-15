@@ -36,7 +36,7 @@ Michael | | | | GMT-7
 [Tord](https://github.com/SunyataZero) | Volunteer coordination, programming | 10+ | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/SunyataZero) | Sweden
 [Christine](https://github.com/SunnyGolden8) | Programming | | | 
 [Gerhard](https://github.com/gerhardvanwyk) | Programming | | | 
-[Sky](https://github.com/jimsky7) | | | | 
+[Sky](https://github.com/jimsky7) | Advisor, WordPress guru | GMT-7 | | California
 [Prashanth](https://github.com/prashant-nema) | | | | 
 Anders | | | | 
 Nandu | | | | 
