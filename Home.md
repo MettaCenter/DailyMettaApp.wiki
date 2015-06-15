@@ -29,17 +29,18 @@ Activity | Open issues | Templates/Checklists
 
 ##### Overview
 
-Person | Personal todo | Assigned issues | [Timezone](http://www.thetimezoneconverter.com/) | Roles | Hours/week
---- | --- | --- | --- | --- | --- | ---
-Stephanie | | | GMT-7 |
-Michael |
-[Tord](https://github.com/SunyataZero) | [link](https://github.com/MettaCenter/DailyMettaApp/issues/1) | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/SunyataZero) | GMT+2 | Volunteer coordination, programming | 10+
-[Christine](https://github.com/SunnyGolden8) | | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/SunnyGolden8) | GMT-7 | Programming
-[Gerhard](https://github.com/gerhardvanwyk) | | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/gerhardvanwyk) | GMT+2 | Programming
-Sky | 
-Prashanth | 
-Nandu | 
-Anders | 
+Person | Roles | Hours/week | Assigned issues | [Timezone](http://www.thetimezoneconverter.com/)
+--- | --- | --- | --- | --- | ---
+Stephanie | | | | GMT-7
+Michael | | | | GMT-7
+[Tord](https://github.com/SunyataZero) | [link](https://github.com/MettaCenter/DailyMettaApp/issues/1) | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/SunyataZero) | Sweden | Volunteer coordination, programming | 10+
+[Christine](https://github.com/SunnyGolden8) | Programming | | GMT-7 | 
+[Gerhard](https://github.com/gerhardvanwyk) | Programming | | GMT+2 | 
+[Sky](https://github.com/jimsky7) | | | | 
+[Prashanth](https://github.com/prashant-nema) | | | | 
+Anders | | | | 
+Nandu | | | | 
+
 
 
 Remember: Don’t do anything that isn’t play❣
