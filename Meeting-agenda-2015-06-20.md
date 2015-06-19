@@ -8,7 +8,7 @@ We have now posted the ad in many places
 Can you fill in this list:
 https://github.com/MettaCenter/DailyMettaApp/wiki#what-are-the-team-members-up-to
 
-### tech architecture
+### Tech architecture
 
 #### Have downloaded xml
 
