@@ -3,6 +3,8 @@ Welcome to the Daily Metta App wiki! If you are part of the team you can find ou
 If not, you are welcome to [join us!](https://github.com/MettaCenter/DailyMettaApp/blob/master/docs/intro/advertisement-for-devs.md)
 
 #### What is happening in the project?
+Check out our [**Waffle board**](https://waffle.io/MettaCenter/DailyMettaApp) to see the issues we are working on right now
+ 
 The table below shows various software activities and their status in our project:
 
 Activity | Status | Notes
