@@ -35,7 +35,7 @@ Michael | | | | GMT-7
 [Christine](https://github.com/SunnyGolden8) | Programming | | | 
 [Gerhard](https://github.com/gerhardvanwyk) | Programming | | | 
 [Sky](https://github.com/jimsky7) | Advisor, WordPress guru | 2 | | (usually GMT-7) (Jun 17-29 GMT+1)
-[Prashant](https://github.com/prashant-nema) | | | | 
+[Prashant](https://github.com/prashant-nema) |SQLite interaction, Testing | 3| Seattle Time | 
 Anders | | | | 
 Nandu | | | | 
 
