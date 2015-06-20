@@ -1,7 +1,6 @@
-Welcome to the Daily Metta App wiki! If you are part of the team you can find our google group here:
-https://groups.google.com/forum/#!forum/metta-center-developers
+Welcome to the Daily Metta App wiki! If you are part of the team you can find our google group [here](https://groups.google.com/forum/#!forum/metta-center-developers)
  
-If not, you are welcome to join us! If so please contact tord(dot)dellsen(at)gmail(dot)com
+If not, you are welcome to [join us!](https://github.com/MettaCenter/DailyMettaApp/blob/master/docs/intro/advertisement-for-devs.md)
 
 #### What is happening in the project?
 The table below shows various software activities and their status in our project:
