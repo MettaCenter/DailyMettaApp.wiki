@@ -6,20 +6,20 @@ If not, you are welcome to join us! If so please contact tord(dot)dellsen(at)gma
 #### What is happening in the project?
 Welcome! The table below shows various software activities and their status in our project and also contains useful links. Another way to get overview of the project is to check [the milestones page](https://github.com/MettaCenter/DailyMettaApp/milestones)
 
-Activity | Status | Open issues
+Activity | Status | Notes
 --- | --- | ---
-1. [*Requirements*](http://en.wikipedia.org/wiki/Requirements_analysis) | [Completed](https://github.com/MettaCenter/DailyMettaApp/blob/master/docs/requirements-specification.md) | [link](https://github.com/MettaCenter/DailyMettaApp/labels/requirements)
-2. [*UX design*](http://en.wikipedia.org/wiki/User_experience_design) | Ongoing | [link](https://github.com/MettaCenter/DailyMettaApp/labels/ux_design)
-3. [*Tech architecture*](http://en.wikipedia.org/wiki/Software_design) | Ongoing | [link](https://github.com/MettaCenter/DailyMettaApp/labels/tech_arch)
-4. [*Construction*](http://en.wikipedia.org/wiki/Software_construction) | [link](https://github.com/MettaCenter/DailyMettaApp/labels/construction)
-5. [*Testing*](http://en.wikipedia.org/wiki/Software_testing) | [link](https://github.com/MettaCenter/DailyMettaApp/labels/testing)
-6. [*Deployment*](http://en.wikipedia.org/wiki/Software_deployment) | 
-7. [*Maintenance*](http://en.wikipedia.org/wiki/Software_maintenance) | 
+1. Requirements | [Completed](https://github.com/MettaCenter/DailyMettaApp/blob/master/docs/requirements-specification.md)
+2. UX design | Ongoing | Navigational design has been completed
+3. Tech architecture | Ongoing
+4. Construction | Ongoing
+5. Testing |
+6. Deployment |
+7. Maintenance |
 
 
 Here are a couple of supporting activites:
 
-Activity | Open issues
+Activity | Notes
 --- | ---
 [*Bug fixing*](http://en.wikipedia.org/wiki/Debugging) | 
 [*Documentation*](http://en.wikipedia.org/wiki/Software_documentation) | 
