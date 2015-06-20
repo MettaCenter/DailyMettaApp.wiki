@@ -23,7 +23,7 @@ Activity | Status | Notes
 Bug fixing | 
 Documentation | Ongoing, not completely up to date
 
-Another way to get overview of the status of the project is to look at the [labels page](https://github.com/MettaCenter/DailyMettaApp/labels) (each of the nine type of activities above has a corresponding label)
+Another way to get overview of the status of the project is to look at the [labels page](https://github.com/MettaCenter/DailyMettaApp/labels)
 
 
 #### Who are the team members and what are they up to?
