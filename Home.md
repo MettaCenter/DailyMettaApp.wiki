@@ -4,34 +4,35 @@ https://groups.google.com/forum/#!forum/metta-center-developers
 If not, you are welcome to join us! If so please contact tord(dot)dellsen(at)gmail(dot)com
 
 #### What is happening in the project?
-Welcome! The table below shows various software activities and their status in our project and also contains useful links. Another way to get overview of the project is to check [the milestones page](https://github.com/MettaCenter/DailyMettaApp/milestones)
+The table below shows various software activities and their status in our project:
 
 Activity | Status | Notes
 --- | --- | ---
 1. Requirements | [Completed](https://github.com/MettaCenter/DailyMettaApp/blob/master/docs/requirements-specification.md)
-2. UX design | Ongoing | Navigational design has been completed
+2. UX design | Ongoing | Navigational design has been completed so it is ok to proceed
 3. Tech architecture | Ongoing
 4. Construction | Ongoing
 5. Testing |
 6. Deployment |
 7. Maintenance |
 
+Here are a couple of supporting activities:
 
-Here are a couple of supporting activites:
+Activity | Status | Notes
+--- | --- | --- 
+Bug fixing | 
+Documentation | Ongoing, not completely up to date
 
-Activity | Notes
---- | ---
-[*Bug fixing*](http://en.wikipedia.org/wiki/Debugging) | 
-[*Documentation*](http://en.wikipedia.org/wiki/Software_documentation) | 
+Another way to get overview of the status of the project is to look at the [labels page](https://github.com/MettaCenter/DailyMettaApp/labels) (each of the nine type of activities above has a corresponding label)
 
 
-#### What are the team members up to?
+#### Who are the team members and what are they up to?
 
 Person | Roles | Hours/week | Assigned issues | [Timezone](http://www.thetimezoneconverter.com/)
 --- | --- | --- | --- | --- | ---
 Stephanie | | | | GMT-7
 Michael | | | | GMT-7
-[Tord](https://github.com/SunyataZero) | Volunteer coordination, programming | 10+ | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/SunyataZero) | Sweden
+[Tord](https://github.com/SunyataZero) | Volunteer coordination, programming | 10+ | [link](https://github.com/MettaCenter/DailyMettaApp/issues/assigned/SunyataZero) | CET (Sweden)
 [Christine](https://github.com/SunnyGolden8) | Programming | | | 
 [Gerhard](https://github.com/gerhardvanwyk) | Programming | | | 
 [Sky](https://github.com/jimsky7) | Advisor, WordPress guru | 2 | | (usually GMT-7) (Jun 17-29 GMT+1)
