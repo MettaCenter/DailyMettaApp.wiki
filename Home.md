@@ -39,7 +39,7 @@ Michael | | | | GMT-7
 [Sky](https://github.com/jimsky7) | Advisor, WordPress guru | 2 | | (usually GMT-7) (Jun 17-29 GMT+1)
 [Prashant](https://github.com/prashant-nema) |SQLite interaction, Testing | 3| | Seattle Time(PST)
 Anders | | | | 
-Nandu | | | | 
+Nandu | Porting to iOS, (Manual) Android testing | | | 
 
 
 Remember: Don’t do anything that isn’t play❣
