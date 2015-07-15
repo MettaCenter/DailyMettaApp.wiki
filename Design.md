@@ -1,7 +1,7 @@
 
 ## Project Design Status
 
-[Open design issues](https://waffle.io/MettaCenter/DailyMettaApp?label=ux_design)
+[Design issues](https://waffle.io/MettaCenter/DailyMettaApp?label=ux_design)
 
 ### Navigational design
 
