@@ -40,6 +40,8 @@ Michael | | | | GMT-7
 [Prashant](https://github.com/prashant-nema) |SQLite interaction, Testing | 3| | Seattle Time(PST)
 Anders | | | | 
 Nandu | Porting to iOS, (Manual) Android testing | | | 
+Eliane | Designer
+Tom | Design consultant
 
 
 Remember: Don’t do anything that isn’t play❣
