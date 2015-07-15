@@ -14,7 +14,7 @@ Activity | Status | Notes
 3. Tech architecture | Ongoing
 4. Construction | Ongoing
 5. Testing |
-6. Deployment |
+6. Deployment | Ongoing | For alpha testing, deploying through google play and a closed group
 7. Maintenance |
 
 Here are a couple of supporting activities:
