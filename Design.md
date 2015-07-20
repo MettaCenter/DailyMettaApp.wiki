@@ -5,9 +5,12 @@
 
 ### Navigational design
 
+#### Search
+
 ### Branding
 
-### Etc____
+### Text Font
+
 
 
 ## Resources
