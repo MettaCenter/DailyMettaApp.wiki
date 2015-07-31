@@ -42,6 +42,7 @@ Anders | | | |
 Nandu | Porting to iOS, (Manual) Android testing | | | 
 Eliane | Designer
 Tom | Design consultant
+Trenton | Programmer
 
 
 Remember: Don’t do anything that isn’t play❣
