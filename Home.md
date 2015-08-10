@@ -44,6 +44,7 @@ Eliane | Designer
 Tom | Design consultant
 Trenton | Programmer
 Nisreen | Auto-test developer
+Emily |
 
 
 Remember: Don’t do anything that isn’t play❣
