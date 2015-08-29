@@ -9,7 +9,7 @@ The table below shows various software activities and their status in our projec
 
 Activity | Status | Notes
 --- | --- | ---
-1. Requirements | Completed | You can find the req spec [here](https://github.com/MettaCenter/DailyMettaApp/blob/master/docs/requirements-specification.md)
+1. Requirements | Ongoing | You can find the req spec [here](https://github.com/MettaCenter/DailyMettaApp/blob/master/docs/requirements-specification.md)
 2. UX design | Ongoing | Navigational design has been completed so it is ok to proceed
 3. Tech architecture | Ongoing
 4. Construction | Ongoing
