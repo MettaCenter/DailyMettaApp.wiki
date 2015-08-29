@@ -29,12 +29,12 @@ https://drive.google.com/open?id=0B7YlEmQ9ps_nUS1tcVdGc1FpM0U
 If you have an Android phone you can install it:
 https://github.com/MettaCenter/DailyMettaApp/blob/master/docs/app-installation.md
 
+**Tord will talk with Eliane on Monday**, any questions for her?
+
 This is the first draft version from Eliane:
 ![150806_ux-design_gerbel](https://cloud.githubusercontent.com/assets/10245688/9150477/81322ac8-3dda-11e5-8d22-67068326f720.png)
 
-**Tord will talk with Eliane on Monday**, any questions for her?
-
-Questions
+Questions for this group:
 * Do we want to have the Metta Center transparent wheel icon in the upper left?
 * Text-search: Opinions, feedback?
 
@@ -63,6 +63,7 @@ https://bitbucket.org/sunyata_/testkindmind/src/94397085ead9/src/com/sunyata/kin
 ##### Tord
 * Re-written the code deailing with time and time zones
 * Worked on the front-end
+
 
 ### Android questions and crash course
 
