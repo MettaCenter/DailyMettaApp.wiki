@@ -61,6 +61,7 @@ https://bitbucket.org/sunyata_/testkindmind/src/94397085ead9/src/com/sunyata/kin
 #### Going round the table
 
 ##### Tord
+* Changed from XmlPullParser to the SAX parser
 * Re-written the code deailing with time and time zones
 * Worked on the front-end
 
