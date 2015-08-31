@@ -7,7 +7,7 @@
 * [ ] look into <p> (in general) changing the text size
 * [ ] look into line spacing
 * [ ] High prio: adjusting left-hand side of "daily metta title" to the rest of the text
-* [ ] tablet: using gray for margins, then white, with the white margin width beting the same as the 
+* [ ] tablet: using gray for margins, then white, with the white margin width being the same as the left-hand side margin of the Daily Metta title
 
 #### Search dialog
 * [ ] change coloring for search dialog background (we may want a "darker white")
@@ -32,6 +32,7 @@
 * Are there too many features?
   * Notifications
   * Fav articles
+* Do we want to only have one icon in the action bar? If so which is most important?
 
 
 ### Eliane will leave soon
