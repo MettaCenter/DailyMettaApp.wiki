@@ -45,3 +45,5 @@ Michael/Stephanie said they wanted to present this in a list similar to the sear
 
 #### 4.1 Coloring for calendar
 Do we want to change this? Newer versions of Android seem to show a large colored area. Forturnately it is already turquoise
+
+
