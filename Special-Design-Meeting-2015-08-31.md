@@ -15,9 +15,6 @@ Updated button design with different design options:
 #### 1.1 Metta Center wheel in the upper left corner?
 Michael, Stephanie and Kimberlyn want this
 
-#### 1.2 Action bar for the search results list?
-Right now it looks a bit strange
-
 
 ### 2. End of articles
 
@@ -46,4 +43,7 @@ Michael/Stephanie said they wanted to present this in a list similar to the sear
 #### 4.1 Coloring for calendar
 Do we want to change this? Newer versions of Android seem to show a large colored area. Forturnately it is already turquoise
 
+#### 4.2 Action bar for the search results list?
+Right now it looks a bit strange
 
+text size
