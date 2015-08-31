@@ -26,7 +26,7 @@
     * Here is a design tool that can be useful for generating icons: https://romannurik.github.io/AndroidAssetStudio/icons-launcher.html
 
 
-### A few remaining questions we didn't resolve or bring up
+### A few remaining questions
 * Eliane: Isn't there a point of having different margins to keep the user from associating the action bar with the articles themselves
 * Notifications
 * Are there too many features?
