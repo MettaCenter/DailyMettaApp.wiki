@@ -34,6 +34,7 @@
   * Notifications
   * Fav articles
 * Do we want to only have one icon in the action bar? If so which is most important?
+* **Where to put the list of favorite articles? How do we arrive there?**
 
 
 ### Eliane will leave soon
