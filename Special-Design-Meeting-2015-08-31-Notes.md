@@ -24,6 +24,7 @@
   * Tord's comments:
     * Now flat icons are recommended (has changed not long ago)
     * Here is a design tool that can be useful for generating icons: https://romannurik.github.io/AndroidAssetStudio/icons-launcher.html
+    * Here are logo images for download: https://drive.google.com/folderview?id=0B9X8oRn_fiafRjMwR0pVTWlXc2c&usp=sharing_eid
 
 
 ### A few remaining questions
