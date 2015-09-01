@@ -1,12 +1,19 @@
 
 ### Tord's todo list
-* [ ] Tell Stephanie etc: Eliane wants to not have the icon in the upper left, but there is an icon for starting the app, also there will be a text at the end of each article linking to mettacenter.org. Together these things may be enough branding?
+* [x] Tell Stephanie etc: Eliane wants to not have the icon in the upper left, but there is an icon for starting the app, also there will be a text at the end of each article linking to mettacenter.org. Together these things may be enough branding?
 * [ ] We want to have the weblink text in gray >>The post “Maria Montessori and Gandhiji”–Daily Metta appeared first on Metta Center.<<
-* [ ] Remove Daily metta from title
+* [x] Remove Daily metta from title
 * [ ] Calendar: Remove year from the calendar
+  * http://stackoverflow.com/questions/18272306/set-limit-on-the-datepickerdialog-in-android
+  * Tord's comment: Do we really want this? If the user is using the app at the end of December don't we want her to be able to easily scroll to January?
 * [ ] look into <p> (in general) changing the text size
+  * http://stackoverflow.com/questions/7851781/spannablestring-is-it-possible-to-apply-two-or-more-relativesizespans
+  * http://developer.android.com/reference/android/text/style/RelativeSizeSpan.html
 * [ ] look into line spacing
+  * http://stackoverflow.com/questions/6863974/android-textview-padding-between-lines
+  * http://developer.android.com/reference/android/widget/TextView.html
 * [ ] High prio: adjusting left-hand side of "daily metta title" to the rest of the text
+  * Tord's comment: Wait with this until we have decided if we want to show the wheel in the upper left corner
 * [ ] tablet: using gray for margins, then white, with the white margin width being the same as the left-hand side margin of the Daily Metta title
 
 #### Search dialog
