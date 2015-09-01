@@ -13,7 +13,7 @@ Activity | Status | Notes
 2. UX design | Ongoing | Navigational design has been completed so it is ok to proceed
 3. Tech architecture | Ongoing
 4. Construction | Ongoing
-5. Testing | Started | Instructions for installing the app for manual testing can be found [here](https://github.com/MettaCenter/DailyMettaApp/blob/master/docs/app-installation.md)
+5. Testing | Started | **Notify Kimberlyn when the final testing starts.** Instructions for installing the app for manual testing can be found [here](https://github.com/MettaCenter/DailyMettaApp/blob/master/docs/app-installation.md)
 6. Deployment | Ongoing | For alpha testing, deploying through google play and a closed group
 7. Maintenance |
 
