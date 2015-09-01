@@ -6,7 +6,7 @@
 * [ ] Calendar: Remove year from the calendar
   * http://stackoverflow.com/questions/18272306/set-limit-on-the-datepickerdialog-in-android
   * Tord's comment: Do we really want this? If the user is using the app at the end of December don't we want her to be able to easily scroll to January?
-* [ ] look into <p> (in general) changing the text size
+* [ ] look into changing the text size (for the paragraph and in general)
   * http://stackoverflow.com/questions/7851781/spannablestring-is-it-possible-to-apply-two-or-more-relativesizespans
   * http://developer.android.com/reference/android/text/style/RelativeSizeSpan.html
 * [ ] look into line spacing
