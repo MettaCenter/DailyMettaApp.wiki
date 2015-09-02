@@ -23,6 +23,7 @@
 
 ### Android Design
 * [**Design @ developer.android.com**](http://developer.android.com/design/index.html)
+  * [**Material design**](https://developer.android.com/design/material/index.html)
   * [Downloads](http://developer.android.com/design/downloads/index.html)
   * [Typography](https://www.google.com/design/spec/style/typography.html)
   * [Icons](https://www.google.com/design/icons/)
