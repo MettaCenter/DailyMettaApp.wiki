@@ -17,17 +17,24 @@
 
 ### Dialog/widget
 
+### Where does the user enter text?
+* Is it in the same place that user sees the results?
+  * If not: Is there any risk that the user makes the wrong connection?
+
 ### Results list
+* Back-button only?
 
 
 ## Favorites
 
 ### Upper button
+* Is there a way to make the default state (not favorite) less strong?
 
 ### Lower button
 
 ### List
-
+* How to format each row?
+* Back-button only?
 
 ## Notifications
 Anything we need to think about here?
