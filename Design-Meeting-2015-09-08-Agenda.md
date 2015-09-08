@@ -1,6 +1,10 @@
 
 ## Design images
 
+![150907_ux-design_darft](https://cloud.githubusercontent.com/assets/10245688/9747533/6be96f7a-567e-11e5-8677-53dac6a6f462.png)
+
+![grid](https://cloud.githubusercontent.com/assets/10245688/9747543/7996dc2a-567e-11e5-9d88-1cb24913ab81.png)
+
 
 ## Remaining questions from the last meeting
 * Eliane: Isn't there a point of having different margins to keep the user from associating the action bar with the articles themselves
