@@ -6,6 +6,10 @@
 ![grid](https://cloud.githubusercontent.com/assets/10245688/9747543/7996dc2a-567e-11e5-9d88-1cb24913ab81.png)
 
 
+## All open design issues
+https://waffle.io/MettaCenter/DailyMettaApp?label=ux_design
+
+
 ## Remaining questions from the last meeting
 * Eliane: Isn't there a point of having different margins to keep the user from associating the action bar with the articles themselves
   * The Gmail app does the same as Eliane has suggested
@@ -43,5 +47,4 @@ References:
 * http://developer.android.com/design/patterns/notifications.html
 * http://developer.android.com/design/patterns/notifications_k.html
 
-## [All open design issues](https://waffle.io/MettaCenter/DailyMettaApp?label=ux_design)
 
