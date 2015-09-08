@@ -42,3 +42,6 @@ Anything we need to think about here?
 References:
 * http://developer.android.com/design/patterns/notifications.html
 * http://developer.android.com/design/patterns/notifications_k.html
+
+## [All open design issues](https://waffle.io/MettaCenter/DailyMettaApp?label=ux_design)
+
