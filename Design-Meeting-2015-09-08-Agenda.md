@@ -39,6 +39,8 @@ https://waffle.io/MettaCenter/DailyMettaApp?label=ux_design
 * Is there a way to make the default state (not favorite) less strong?
 
 ### Lower button
+* What was the reason for not using an up buttom? Maybe this could be a good alterantive
+* Will the lower button change looks depending on if the article is a favorite or not?
 
 ### List
 * How to format each row?
