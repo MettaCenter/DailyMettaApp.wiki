@@ -21,7 +21,7 @@ https://waffle.io/MettaCenter/DailyMettaApp?label=ux_design
 * It may be difficult to have the date at the top
 
 
-## Search
+## {High prio} Search
 
 ### Dialog/widget
 
@@ -34,27 +34,26 @@ https://waffle.io/MettaCenter/DailyMettaApp?label=ux_design
 
 ## Calendar
 
-* Do we really want this? If the user is using the app at the end of December don't we want her to be able to easily scroll to January?
-
+* I (Tord) have found a way to limit the date range to one year
+  * Are we sure that we want to do this? If the user is using the app at the end of December we may want her to be able to easily scroll to January?
 
 ## Favorites
 
 ### Upper button
-* Is there a way to make the default state (not favorite) less strong?
+* Is there a way to make the default state (not favorite, grayed out) less strong?
 
-### Lower button
-* What was the reason for not using an up buttom? Maybe this could be a good alterantive
+### {High prio} Lower button
+* What was the reason for not using an up button? (I don't remember) Maybe this could be a good alterantive?
 * Will the lower button change looks depending on if the article is a favorite or not?
 
 ### List
 * How to format each row?
 * Back-button only?
 
-## Notifications
-Anything we need to think about here?
 
-References:
+## {Low prio} Notifications
+Anything we need to think about here? Right now we just display a general reminder for the app
+
+Nofications look different for different versions:
 * http://developer.android.com/design/patterns/notifications.html
 * http://developer.android.com/design/patterns/notifications_k.html
-
-
