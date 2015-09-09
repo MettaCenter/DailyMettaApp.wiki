@@ -14,7 +14,7 @@
 
 ### Text
 * It may be difficult to have the date at the top
-
+* Possible to use the left-most and also have the orange area for the experiment?
 
 ## {High prio} Search
 
