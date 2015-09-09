@@ -6,11 +6,6 @@
 ![grid](https://cloud.githubusercontent.com/assets/10245688/9747543/7996dc2a-567e-11e5-9d88-1cb24913ab81.png)
 
 
-
-## All open design issues
-https://waffle.io/MettaCenter/DailyMettaApp?label=ux_design
-
-
 ## Remaining questions from the last meeting
 * Eliane: Isn't there a point of having different margins to keep the user from associating the action bar with the articles themselves
   * The Gmail app does the same as Eliane has suggested
@@ -32,10 +27,12 @@ https://waffle.io/MettaCenter/DailyMettaApp?label=ux_design
 ### Results list
 * Back-button only?
 
+
 ## Calendar
 
 * I (Tord) have found a way to limit the date range to one year
   * Are we sure that we want to do this? If the user is using the app at the end of December we may want her to be able to easily scroll to January?
+
 
 ## Favorites
 
@@ -57,3 +54,7 @@ Anything we need to think about here? Right now we just display a general remind
 Nofications look different for different versions:
 * http://developer.android.com/design/patterns/notifications.html
 * http://developer.android.com/design/patterns/notifications_k.html
+
+
+## {Low prio, only included as a reference} All open design issues
+https://waffle.io/MettaCenter/DailyMettaApp?label=ux_design
