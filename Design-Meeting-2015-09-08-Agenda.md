@@ -28,6 +28,10 @@ https://waffle.io/MettaCenter/DailyMettaApp?label=ux_design
 ### Results list
 * Back-button only?
 
+## Calendar
+
+* Do we really want this? If the user is using the app at the end of December don't we want her to be able to easily scroll to January?
+
 
 ## Favorites
 
