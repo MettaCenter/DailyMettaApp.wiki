@@ -1,4 +1,9 @@
-Please note: User feature tesing is not covered in this document, it only covers the quality of the application, the goal is to reduce the number of errors that the user runs into
+This document covers:
+* ways to reduce the number of bugs in the app with the ultimate goal to improve the user experience
+
+The document does not cover:
+* non-technical testing of the UX design)
+* alpha testing
 
 
 ## Code quality
@@ -9,14 +14,19 @@ Tracking values (stepping) in sensitive parts of the application using the Andro
 ### Code Reviews
 At least two people have looked at the code
 
-## Manual testing
+## Internal testing
+https://developer.android.com/tools/testing/what_to_test.html
 
-## Auto-testing
+### Manual testing
+Testing Strategy:
 
-### Robotium
+
+### Auto-testing
+
+#### Robotium
 In the best case the tests that we have for manual testing can be run here as well (since Robotium is a GUI test framework)
 
-### JUnit
+#### JUnit
 Might be interesting to use for database testing. Since Robotium uses JUnit it is easy to mix (but perhaps we should be clear what is what)
 
 ## Logging and exception handling
@@ -29,3 +39,4 @@ Reference: http://stackoverflow.com/questions/32527481/how-to-deal-with-errors-s
 
 ## BETA testing
 
+Target groups: Not determined yet, but probably we want to send the app to people in our Daily Metta email list
