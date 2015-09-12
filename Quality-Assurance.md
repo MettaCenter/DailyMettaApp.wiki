@@ -17,8 +17,9 @@ At least two people have looked at the code
 ## Internal testing
 https://developer.android.com/tools/testing/what_to_test.html
 
+https://github.com/MettaCenter/DailyMettaApp/wiki/Testing
+
 ### Manual testing
-Testing Strategy:
 
 
 ### Auto-testing
