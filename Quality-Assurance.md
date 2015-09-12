@@ -40,3 +40,6 @@ Reference: http://stackoverflow.com/questions/32527481/how-to-deal-with-errors-s
 ## BETA testing
 
 Target groups: Not determined yet, but probably we want to send the app to people in our Daily Metta email list
+
+Reference: https://github.com/MettaCenter/DailyMettaApp/wiki/Beta-testing
+
