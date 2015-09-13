@@ -7,6 +7,7 @@ Date and time zones |
 Network | How do we test this? |
 Downloading articles |
 Database | Pure JUnit?
+Task and activity stacks |
 Other |
 
 Possible error areas to be aware of when testing:
