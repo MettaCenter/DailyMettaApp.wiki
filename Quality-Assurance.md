@@ -11,6 +11,8 @@ The document does not cover:
 ### Running in debug mode
 Tracking values (stepping) in sensitive parts of the application using the Android Studio debug mode
 
+### Android Device Monitor
+
 ### Code Reviews
 At least two people have looked at the code
 
@@ -43,4 +45,9 @@ Reference: http://stackoverflow.com/questions/32527481/how-to-deal-with-errors-s
 Target groups: Not determined yet, but probably we want to send the app to people in our Daily Metta email list
 
 Reference: https://github.com/MettaCenter/DailyMettaApp/wiki/Beta-testing
+
+
+## Appendix A: Known bugs
+
+https://github.com/MettaCenter/DailyMettaApp/blob/master/docs/risks-and-defects.md
 
