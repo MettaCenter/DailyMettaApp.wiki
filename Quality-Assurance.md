@@ -29,6 +29,9 @@ https://github.com/MettaCenter/DailyMettaApp/wiki/Testing
 
 ### Auto-testing
 
+Robotium JavaDoc: http://robotium.googlecode.com/svn/doc/index.html
+
+
 ### Stress-testing
 
 
