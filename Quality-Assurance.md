@@ -29,6 +29,9 @@ https://github.com/MettaCenter/DailyMettaApp/wiki/Testing
 
 ### Auto-testing
 
+### Stress-testing
+
+
 #### Robotium
 In the best case the tests that we have for manual testing can be run here as well (since Robotium is a GUI test framework)
 
