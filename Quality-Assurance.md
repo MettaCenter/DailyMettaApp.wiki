@@ -13,6 +13,9 @@ Tracking values (stepping) in sensitive parts of the application using the Andro
 
 ### Android Device Monitor
 
+### Logcat errors and warnings
+Switch to warnings as the lowest level (errors and wtf will be caught as well)
+
 ### Code Reviews
 At least two people have looked at the code
 
