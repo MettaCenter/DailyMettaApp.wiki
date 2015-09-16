@@ -9,11 +9,11 @@
 
 ### 16 sept
 
-* question: adding a section called "nonviolent principles" to the app?
+* {Let brains work on this in the background} question: adding a section called "nonviolent principles" to the app?
 * more generally: who is the target group?
-* can we make a good intro video? who made the 3-minute video for Metta?
+* {Not possible, we need to make one ourselves} can we make a good intro video? who made the 3-minute video for Metta?
 * **[article update](https://github.com/MettaCenter/DailyMettaApp/wiki/Article-text-update)**
-* three sharing buttons at the bottom? i need input from Eliane
+* {Yes} three sharing buttons at the bottom? i need input from Eliane
 * maybe button for scrolling to top?
 
 Todo:
