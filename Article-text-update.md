@@ -2,6 +2,11 @@
 * [ ] Stephanie: Can we do one update together?
   * [ ] And look at the first and latest article
 
+Useful links:
+* First article: http://mettacenter.org/wp-admin/post.php?post=14699&action=edit
+* Latest article: http://mettacenter.org/wp-admin/post.php?post=17396&action=edit
+* Atom feed: http://mettacenter.org/category/daily-metta/feed/atom/
+
 ### Date & Quote
 
 ```
