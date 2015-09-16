@@ -16,5 +16,9 @@
 * three sharing buttons at the bottom? i need input from Eliane
 * maybe button for scrolling to top?
 
+Todo:
+* [ ] Tord: What specific images do we need for google play? Send the list to Kimberlyn
+* [ ] Tord: Implement three buttons
+
 
 
