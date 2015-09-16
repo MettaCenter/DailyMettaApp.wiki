@@ -51,4 +51,10 @@ Consider Gandhi’s words, that a “love of humanity” is at the forefront of 
 <span style="font-weight: 400;">What is your heart calling out for you to learn or from whom to learn? Follow its guidance. </span>
 ```
 
-### Removing anything after the experiment in nonviolence
+### Todo: Removing anything after the experiment in nonviolence
+
+### Reference: Yoast SEO addition
+
+```
+<p>The post <a rel="nofollow" href="http://mettacenter.org/daily-metta/the-education-of-a-lifetime-daily-metta/">&#8220;The education of a lifetime&#8221;&#8211;Daily Metta</a> appeared first on <a rel="nofollow" href="http://mettacenter.org">Metta Center</a>.</p>
+```
