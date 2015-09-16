@@ -1,6 +1,6 @@
 
-[ ] Stephanie: Can we do one update together?
-  [ ] And look at the first and latest article
+* [ ] Stephanie: Can we do one update together?
+  * [ ] And look at the first and latest article
 
 ### Date & Quote
 
