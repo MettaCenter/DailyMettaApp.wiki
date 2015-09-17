@@ -31,5 +31,5 @@ Todo:
   * Alt 2: "dialog" ("pop-up")
 * [article update](https://github.com/MettaCenter/DailyMettaApp/wiki/Article-text-update)
   * It may be possible to add custom html comments, this would help me a lot, but would also mean that we need to edit articles in text mode
-
+* Susan can help with legal issues? Copyright for icon and graphics?
 
