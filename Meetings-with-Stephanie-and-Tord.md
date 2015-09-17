@@ -18,7 +18,8 @@
 
 Todo:
 * [ ] Tord: What specific images do we need for google play? Send the list to Kimberlyn
-* [ ] Tord: Implement three buttons
+* [x] Tord: Implement three buttons
+* [ ] Tord: Investigate span tag and if we need it
 
 
 
