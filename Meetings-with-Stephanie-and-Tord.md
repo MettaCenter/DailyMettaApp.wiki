@@ -1,3 +1,4 @@
+
 ### 17 sept
 * Find beta testers with no knowledge about nonviolence
   * Stefan, Mamma, Pappa
@@ -10,6 +11,7 @@
 * Susan can help with legal issues? Copyright for icon and graphics?
 * Move bookmarks to action bar and move datepicker to overflow menu?
 * Tiny notification icon
+* Soneile - digital design
 
 
 ### 16 sept
@@ -34,7 +36,13 @@ Todo:
 * **{Yes} Can we can trust info from the server, we will get seo yoast from the server**
 
 
-### Reference: Last design images from Eliane
+### References
+
+* [Beta testing](https://github.com/MettaCenter/DailyMettaApp/wiki/Beta-testing)
+<!--- * []() -->
+
+
+#### Last design images from Eliane
 
 ![150907_ux-design_darft](https://cloud.githubusercontent.com/assets/10245688/9747533/6be96f7a-567e-11e5-8677-53dac6a6f462.png)
 
