@@ -1,10 +1,14 @@
-### 15 sept
+### 17 sept
 
-* {Yes, Done} allowing the user to press back to go back to the search results?
-  * {Yes, Done} same with bookmarks?
-* {Yes, Done} add quote below the title in the favorites list?
-  * {Yes} can you find an Android device?
-* **{Yes} Can we can trust info from the server, we will get seo yoast from the server**
+* Find beta testers with no knowledge about nonviolence
+  * Stefan, Mamma, Pappa
+* How to communicate with users new to nonviolence?
+  * Alt 1: "activity" (screen)
+  * Alt 2: "dialog" ("pop-up")
+* [article update](https://github.com/MettaCenter/DailyMettaApp/wiki/Article-text-update)
+  * It may be possible to add custom html comments, this would help me a lot, but would also mean that we need to edit articles in text mode
+* Susan can help with legal issues? Copyright for icon and graphics?
+
 
 
 ### 16 sept
@@ -22,14 +26,19 @@ Todo:
 * [ ] Tord: Investigate span tag and if we need it
 
 
-### 17 sept
 
-* Find beta testers with no knowledge about nonviolence
-  * Stefan, Mamma, Pappa
-* How to communicate with users new to nonviolence?
-  * Alt 1: "activity" (screen)
-  * Alt 2: "dialog" ("pop-up")
-* [article update](https://github.com/MettaCenter/DailyMettaApp/wiki/Article-text-update)
-  * It may be possible to add custom html comments, this would help me a lot, but would also mean that we need to edit articles in text mode
-* Susan can help with legal issues? Copyright for icon and graphics?
+### 15 sept
 
+* {Yes, Done} allowing the user to press back to go back to the search results?
+  * {Yes, Done} same with bookmarks?
+* {Yes, Done} add quote below the title in the favorites list?
+  * {Yes} can you find an Android device?
+* **{Yes} Can we can trust info from the server, we will get seo yoast from the server**
+
+
+
+### Reference: Last design images from Eliane
+
+![150907_ux-design_darft](https://cloud.githubusercontent.com/assets/10245688/9747533/6be96f7a-567e-11e5-8677-53dac6a6f462.png)
+
+![grid](https://cloud.githubusercontent.com/assets/10245688/9747543/7996dc2a-567e-11e5-9d88-1cb24913ab81.png)
