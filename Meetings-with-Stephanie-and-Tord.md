@@ -9,6 +9,7 @@
     * html blocks: http://www.w3schools.com/html/html_blocks.asp
 * Susan can help with legal issues? Copyright for icon and graphics?
 * Move bookmarks to action bar and move datepicker to overflow menu?
+* Tiny notification icon
 
 
 ### 16 sept
