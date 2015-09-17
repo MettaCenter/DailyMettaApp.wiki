@@ -23,7 +23,7 @@
 * maybe button for scrolling to top?
 
 Todo:
-* [ ] Tord: What specific images do we need for google play? Send the list to Kimberlyn
+* [x] Tord: What specific images do we need for google play? Send the list to Kimberlyn
 * [x] Tord: Implement three buttons
 
 
