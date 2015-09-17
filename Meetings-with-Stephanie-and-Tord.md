@@ -1,6 +1,6 @@
 
 ### 17 sept
-* Find beta testers with no knowledge about nonviolence
+* Find beta testers with *no knowledge about nonviolence*
   * Stefan, Mamma, Pappa
 * How to communicate with users new to nonviolence?
   * Alt 1: "activity" (screen)
