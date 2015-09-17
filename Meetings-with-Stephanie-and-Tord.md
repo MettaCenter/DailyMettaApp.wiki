@@ -25,7 +25,6 @@
 Todo:
 * [ ] Tord: What specific images do we need for google play? Send the list to Kimberlyn
 * [x] Tord: Implement three buttons
-* [ ] Tord: Investigate span tag and if we need it
 
 
 ### 15 sept
