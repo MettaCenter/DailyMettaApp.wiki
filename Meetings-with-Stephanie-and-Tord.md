@@ -19,10 +19,10 @@
 
 Tord's todos
 
-* [ ] carousel
+* [x] carousel explanation
 * [ ] move bookmarks priority
 * [ ] Soneile : Digital design, can ask
-* [ ] small icon:
+* [x] email about small icon:
   * gandhi
   * heart
   * peace sign
