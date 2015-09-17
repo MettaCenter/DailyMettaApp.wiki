@@ -1,5 +1,5 @@
 
-## Email for sending out
+## Email to possible BETA testers
 
 Title: Android app or Daily Metta App for Android
 
