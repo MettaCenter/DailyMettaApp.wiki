@@ -13,12 +13,14 @@
 * Tiny notification icon
 * Soneile - digital design
 
+
+* People on the daily metta email list are new to nonviolence, they are sometimes just interested in the organization
+
+
 Tord's todos
 
 * [ ] carousel
-* [ ] people on the list are new to nonviolence, they are sometimes just interested in the organization
 * [ ] move bookmarks priority
-* [ ] backlog: ticker ntification image
 * [ ] Soneile : Digital design, can ask
 * [ ] small icon:
   * gandhi
