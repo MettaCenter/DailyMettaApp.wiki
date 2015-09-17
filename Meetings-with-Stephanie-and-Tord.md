@@ -7,6 +7,7 @@
   * Alt 2: "dialog" ("pop-up")
 * [article update](https://github.com/MettaCenter/DailyMettaApp/wiki/Article-text-update)
   * It may be possible to add **custom html comments or tags**, this would help me a lot, but would also mean that we need to edit articles in text mode
+    * html blocks: http://www.w3schools.com/html/html_blocks.asp
 * Susan can help with legal issues? Copyright for icon and graphics?
 * Move bookmarks to action bar and move datepicker to overflow menu?
 
