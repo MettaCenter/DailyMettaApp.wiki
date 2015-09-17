@@ -13,6 +13,20 @@
 * Tiny notification icon
 * Soneile - digital design
 
+Tord's todos
+
+* [ ] carousel
+* [ ] people on the list are new to nonviolence, they are sometimes just interested in the organization
+* [ ] move bookmarks priority
+* [ ] backlog: ticker ntification image
+* [ ] Soneile : Digital design, can ask
+* [ ] small icon:
+  * gandhi
+  * heart
+  * peace sign
+    * look online
+    * emily
+
 
 ### 16 sept
 * {Let brains work on this in the background} question: adding a section called "nonviolent principles" to the app?
