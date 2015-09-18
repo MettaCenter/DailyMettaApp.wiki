@@ -1,3 +1,6 @@
+### 18 sept
+* Go to present date?
+
 
 ### 17 sept
 * Find beta testers with *no knowledge about nonviolence*
@@ -20,8 +23,8 @@
 Tord's todos
 
 * [x] carousel explanation
-* [ ] move bookmarks priority
-* [ ] Soneile : Digital design, can ask
+* [x] move bookmarks priority
+* [x] Soneile : Digital design, can ask
 * [x] email about small icon:
   * gandhi
   * heart
