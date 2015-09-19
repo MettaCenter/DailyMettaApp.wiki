@@ -8,7 +8,12 @@ Useful links:
   * Latest article: http://mettacenter.org/wp-admin/post.php?post=17396&action=edit
 * Atom feed: http://mettacenter.org/category/daily-metta/feed/atom/
 
+
+
 ### Date & Quote
+
+* Todo: Split into two parts
+* Todo: Quote formatting (citation marks for extraction)
 
 ```
 <h1><img class="wp-image-14700 alignleft" src="http://mettacenter.org/wp-content/uploads/2015/01/images.jpg" alt="images" width="262" height="235" />January 1</h1>
