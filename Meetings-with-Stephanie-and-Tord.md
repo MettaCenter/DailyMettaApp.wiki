@@ -1,5 +1,6 @@
 ### x sept
 * Go to present date?
+* [ ] Bookmarks icon: Use border
 
 
 ### 17 sept
