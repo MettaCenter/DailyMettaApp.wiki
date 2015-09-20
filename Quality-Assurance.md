@@ -8,6 +8,11 @@ The document does not cover:
 
 ## Code quality
 
+### Lint
+
+* http://developer.android.com/tools/help/lint.html
+* http://tools.android.com/tips/lint
+
 ### Running in debug mode
 Tracking values (stepping) in sensitive parts of the application using the Android Studio debug mode
 
