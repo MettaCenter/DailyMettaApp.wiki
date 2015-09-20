@@ -13,7 +13,10 @@ Useful links:
 ### Date & Quote
 
 * Todo: Split into two parts
-* Todo: Quote formatting (citation marks for extraction)
+* Todo: Quote formatting: citation marks for extraction
+* Todo: Quote formatting: Date
+> Hi Tord, some of the daily mettas in the earlier format list the date in numerals or in an inconsistent manner. The way I have been doing it for a few months now is with the month then day then year, like November 1, 1924. 
+
 
 ```
 <h1><img class="wp-image-14700 alignleft" src="http://mettacenter.org/wp-content/uploads/2015/01/images.jpg" alt="images" width="262" height="235" />January 1</h1>
