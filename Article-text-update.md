@@ -15,6 +15,7 @@ Useful links:
 * Todo: Split into two parts
 * Todo: Quote formatting: citation marks for extraction
 * Todo: Quote formatting: Date
+
 > Hi Tord, some of the daily mettas in the earlier format list the date in numerals or in an inconsistent manner. The way I have been doing it for a few months now is with the month then day then year, like November 1, 1924. 
 
 
