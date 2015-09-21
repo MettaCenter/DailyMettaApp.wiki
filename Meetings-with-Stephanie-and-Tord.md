@@ -1,6 +1,8 @@
-### x sept
+### 21 sept
 * Go to present date?
-* [ ] Bookmarks icon: Use border
+* Article formatting
+* Android unit Stephanie?
+* How to communicate with users new to nonviolence?
 
 
 ### 17 sept
